@@ -1,0 +1,24 @@
+# Datasets (personal hand images, regenerate locally with train.py)
+Gestures/
+Gestures_split/
+
+# Training visualization batches (mosaics of dataset images)
+runs/**/train_batch*.jpg
+runs/**/val_batch*.jpg
+runs/**/*.cache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
